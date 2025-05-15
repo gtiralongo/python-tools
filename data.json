@@ -33,5 +33,12 @@
         "defensa": 5,
         "ataque": 8,
         "posici\u00f3n": "Delantero"
+    },
+    "Jugador6": {
+        "name": "Nacho",
+        "velocidad": 5,
+        "defensa": 5,
+        "ataque": 5,
+        "posici\u00f3n": "Delantero"
     }
 }
